@@ -1,0 +1,14 @@
+# dynamic-listing-tool : une commande par ligne
+#   nom | description | #tags | commande a executer (optionnel, cree l'alias)
+# les lignes qui commencent par # sont ignorees
+
+disk-usage   | show disk usage of mounted filesystems | #system #disk         | df -h
+exiftool     | read and edit file metadata            | #forensic #metadata
+gitlog       | compact git history graph              | #git #dev             | git log --oneline --graph --decorate -20
+htop         | interactive process viewer             | #system #monitor
+lan-scan     | quick ping sweep of the local /24      | #network #scan #recon | nmap -sn 192.168.1.0/24
+myip         | print public IP address                | #network              | curl -s https://ifconfig.me
+ports        | list listening TCP/UDP ports           | #network #system      | ss -tulpn
+serve        | serve current folder over HTTP         | #web #dev             | python3 -m http.server 8000
+weather      | weather forecast in the terminal       | #misc                 | curl -s wttr.in/?0
+whois-demo   | whois lookup on example.com            | #osint #network       | whois example.com
